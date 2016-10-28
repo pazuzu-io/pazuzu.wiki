@@ -27,6 +27,37 @@ Example: Dockerfile describes a python Django app which requires following compo
 - Some additional libraries installed (--> several Features)
 - Run script or entrypoint defined (--> this is a Feature)
 
+Following Dockerfile is split into Features:
+```
+-----------------+
+FROM python:3.4
+-----------------# Feature defines base image
+
+-----------------+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends \
+        postgresql-client
+-----------------# Feature defines extra software to install
+
+-----------------+
+WORKDIR /usr/src/app
+COPY requirements.txt ./
+RUN pip install -r requirements.txt
+-----------------# Feature defines requirements to be installed with pip
+
+-----------------+
+COPY . .
+-----------------# Feature defines source code to be copied
+
+-----------------+
+EXPOSE 8000
+-----------------# Feature defines port to be exposed
+
+-----------------+
+CMD ["python", "manage.py", "runserver", "0.0.0.0:8000"]
+-----------------# Feature defines command to execute on container start
+```
+
 # CLI tool
 
 ## Purpose of CLI tool
