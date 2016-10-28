@@ -62,4 +62,6 @@ CMD ["python", "manage.py", "runserver", "0.0.0.0:8000"]
 
 ## Purpose of CLI tool
 
-One word: simplicity
+One word: simplicity. Usage philosophy is similar to Homebrew: you have just 1 executable binary that fetches recipes from datastorage (e.g. Git repository) and builds Dockerfile out of those recipes.
+
+In such case we can delegate all the operations related to access control, UI, feature management to external system. For instance, Github does its job a waaaaaaaay better than homemade web GUI that we could possibly build :). Also, such approach makes development super easy. All you need to do is to hack into 1 project written in 1 language. No need to embrace tons of technology stuff and spend a day trying to set up and configure CLI, UI, Database, proxies, etc.
