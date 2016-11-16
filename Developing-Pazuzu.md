@@ -15,9 +15,9 @@
 - Run “Hello World!” of Docker https://docs.docker.com/engine/getstarted/step_one/#/step-3-verify-your-installation 
 - Please run above after you’ve installed docker -or- docker-engine.
 
-### Install GoLang /Properly/
-- *NOTE* This method/procedure is not absolute truth about /Installing GoLang/.
-  - /But/, this would reduces few frictions that you could experience. (If you are new to Go.)
+### Install GoLang _Properly_
+- *NOTE* This method/procedure is not absolute truth about _Installing GoLang_.
+  - _But_, this would reduces few frictions that you could experience. (If you are new to Go.)
 - Please download binary tarball from: https://golang.org/doc/install
 - Untar downloaded tar-file into your home.
    ```bash
