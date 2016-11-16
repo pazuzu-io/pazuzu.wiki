@@ -17,7 +17,7 @@
 
 ### Install GoLang _Properly_
 - *NOTE* This method/procedure is not absolute truth about _Installing GoLang_.
-  - _But_, this would reduces few frictions that you could experience. (If you are new to Go.)
+  - _But_, this would reduces few frictions that you might experience. (If you are new to Go.)
 - Please download binary tarball from: https://golang.org/doc/install
 - Untar downloaded tar-file into your home.
    ```bash
