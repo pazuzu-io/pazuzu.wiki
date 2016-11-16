@@ -21,9 +21,9 @@
    ```bash
    cd ~ && tar xvfz ...
    ```
-- Then, you get “~/go” directory.
-- Set “GOROOT” environment variable within your profile script (~/.profile, ~/.bashrc, ~/.zshrc …)
-- Append line to login script (e.g. to `~/.bash_profile`): 
+- Then, you get `~/go` directory.
+- Set `GOROOT` environment variable within your profile script (Eg. ~/.profile, ~/.bashrc, ~/.zshrc …)
+- Append line to login script (e.g. to `~/.profile`): 
    ```bash
    export GOROOT=~/go && export PATH=$PATH:$GOROOT/bin
    ```
